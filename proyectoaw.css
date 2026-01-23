@@ -583,3 +583,16 @@ a:hover {
     white-space: nowrap;
     border: 0;
 }
+
+/* -------------------------------------- */
+/* Estilos para la foto de perfil         */
+/* -------------------------------------- */
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
